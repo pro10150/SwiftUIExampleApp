@@ -1,0 +1,24 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lf" : {
+
+    },
+    "Convert" : {
+
+    },
+    "Enter amount" : {
+
+    },
+    "Favorite" : {
+
+    },
+    "Hello, world!" : {
+
+    },
+    "Select Currency" : {
+
+    }
+  },
+  "version" : "1.0"
+}
