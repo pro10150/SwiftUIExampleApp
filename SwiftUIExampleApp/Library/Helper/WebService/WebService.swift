@@ -12,7 +12,7 @@ class WebService: Codable {
 		fromURL: String,
 		params: Dictionary<String, String>? = nil
 	) async -> T? {
-		let apiKey = "fca_live_LeQxQTE98edYGsoVQVa1LLByedcbRDvrKsQibcXF"
+		let apiKey = "YOUR-API-KEY"
 		do {
 			guard let url = URL(string: fromURL) else { throw NetworkError.badUrl }
 			var request = URLRequest(url: url)

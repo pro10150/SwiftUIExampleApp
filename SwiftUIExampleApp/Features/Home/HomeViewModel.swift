@@ -39,7 +39,7 @@ private extension HomeViewModel {
 		DispatchQueue.main.async {
 			Task {
 				do {
-					guard let downloadedCurrencies: CurrencyDataModel = await WebService().downloadData(fromURL: "https://api.freecurrencyapi.com/v1/currencies") else {
+					guard let downloadedCurrencies: CurrencyDataModel = await WebService().downloadData(fromURL: Constants.getCurrenciesURL) else {
 						self.displayIndicater(isShow: false)
 						return
 					}
